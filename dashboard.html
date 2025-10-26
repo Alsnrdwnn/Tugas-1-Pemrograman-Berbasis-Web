@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SITTA - Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div>
+                <h1>Dashboard Aplikasi SITTA</h1>
+                <div id="greeting-message"></div>
+            </div>
+            <button id="logout-btn" class="btn logout-btn">Logout</button>
+        </div>
+    </header>
+
+    <nav class="main-nav">
+        <ul>
+            <li><a href="dashboard.html" class="active">Dashboard</a></li>
+            <li><a href="stok.html">Informasi Bahan Ajar</a></li>
+            <li><a href="tracking.html">Tracking Pengiriman</a></li>
+            <li class="dropdown">
+                <a href="javascript:void(0)">Laporan ▼</a>
+                <div class="dropdown-content">
+                    <a href="#">Monitoring Progress DO Bahan Ajar</a>
+                    <a href="#">Rekap Bahan Ajar</a>
+                    <a href="#">Laporan Bulanan</a>
+                </div>
+            </li>
+            <li><a href="#">History Transaksi</a></li>
+        </ul>
+    </nav>
+    
+    <main>
+        <div class="dashboard-welcome">
+            <h2>Selamat Datang di SITTA</h2>
+            <p>Sistem Informasi Tracking & Transaksi Bahan Ajar Universitas Terbuka</p>
+        </div>
+
+        <div class="dashboard-grid">
+            <div class="dashboard-card">
+                <h3>📚 Informasi Bahan Ajar</h3>
+                <p>Lihat stok dan informasi lengkap bahan ajar yang tersedia</p>
+                <a href="stok.html" class="btn secondary">Lihat Stok</a>
+            </div>
+
+            <div class="dashboard-card">
+                <h3>📦 Tracking Pengiriman</h3>
+                <p>Lacak status pengiriman bahan ajar dengan nomor resi</p>
+                <a href="tracking.html" class="btn secondary">Tracking</a>
+            </div>
+
+            <div class="dashboard-card">
+                <h3>📊 Laporan</h3>
+                <p>Akses berbagai laporan dan monitoring progress</p>
+                <a href="#" class="btn secondary">Lihat Laporan</a>
+            </div>
+
+            <div class="dashboard-card">
+                <h3>🕐 History Transaksi</h3>
+                <p>Riwayat transaksi dan pemesanan bahan ajar</p>
+                <a href="#" class="btn secondary">Lihat History</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Universitas Terbuka. All rights reserved.</p>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

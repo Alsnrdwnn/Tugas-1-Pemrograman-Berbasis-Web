@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SITTA - Tracking Pengiriman</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div>
+                <h1>Tracking Pengiriman Bahan Ajar</h1>
+                <p>Lacak status pengiriman bahan ajar Anda</p>
+            </div>
+            <button id="logout-btn" class="btn logout-btn">Logout</button>
+        </div>
+    </header>
+
+    <nav class="main-nav">
+        <ul>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="stok.html">Informasi Bahan Ajar</a></li>
+            <li><a href="tracking.html" class="active">Tracking Pengiriman</a></li>
+            <li class="dropdown">
+                <a href="javascript:void(0)">Laporan ▼</a>
+                <div class="dropdown-content">
+                    <a href="#">Monitoring Progress DO Bahan Ajar</a>
+                    <a href="#">Rekap Bahan Ajar</a>
+                    <a href="#">Laporan Bulanan</a>
+                </div>
+            </li>
+            <li><a href="#">History Transaksi</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="tracking-intro">
+            <p>Masukkan nomor DO atau nomor resi pengiriman untuk melacak status bahan ajar Anda</p>
+        </div>
+
+        <form id="tracking-form" class="search-bar">
+            <input type="text" id="nomor-do" placeholder="Masukkan No. DO / Resi (contoh: 2023001234)" required>
+            <button type="submit" class="btn primary">🔍 Lacak</button>
+        </form>
+
+        <div id="tracking-result" class="result-box">
+            <div class="no-data">
+                <p>📦 Belum ada data tracking yang ditampilkan</p>
+                <p>Silakan masukkan nomor DO/Resi di atas</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Universitas Terbuka. All rights reserved.</p>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

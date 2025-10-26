@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SITTA - Login</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="login-container">
+        <div style="text-align: center; margin-bottom: 20px;">
+            <img src="assets/logo_UT.png" alt="Logo UT" style="width: 80px; height: auto;">
+        </div>
+        <h1 style="text-align: center;">SITTA</h1>
+        <p style="text-align: center; color: #666; margin-bottom: 20px;">Sistem Informasi Tracking & Transaksi Bahan Ajar</p>
+        
+        <form id="login-form">
+            <div class="input-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="nama@ut.ac.id" required>
+            </div>
+            <div class="input-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" placeholder="Masukkan password" required>
+            </div>
+            <div id="error-message" class="error-message" style="display: none;"></div>
+            <button type="submit" class="btn primary">Login</button>
+        </form>
+        
+        <div class="link-group">
+            <a href="#" id="forgot-password-link">Lupa Password?</a>
+            <span> | </span>
+            <a href="#" id="register-link">Daftar</a>
+        </div>
+        
+
+    <div id="forgot-password-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Lupa Password</h2>
+            <p>Silakan hubungi admin untuk bantuan reset password.</p>
+            <p><strong>Email Admin:</strong> admin@ut.ac.id</p>
+        </div>
+    </div>
+
+    <div id="register-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Pendaftaran Akun</h2>
+            <p>Fitur pendaftaran saat ini hanya dapat dilakukan oleh adminr SITTA.</p>
+            <p>Silakan hubungi admin di <strong>admin@ut.ac.id</strong> untuk membuat akun baru.</p>
+        </div>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

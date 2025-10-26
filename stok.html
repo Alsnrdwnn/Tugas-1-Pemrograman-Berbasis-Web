@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SITTA - Stok Bahan Ajar</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div>
+                <h1>Informasi Stok Bahan Ajar</h1>
+                <p>Data Bahan Ajar Universitas Terbuka</p>
+            </div>
+            <button id="logout-btn" class="btn logout-btn">Logout</button>
+        </div>
+    </header>
+
+    <nav class="main-nav">
+        <ul>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="stok.html" class="active">Informasi Bahan Ajar</a></li>
+            <li><a href="tracking.html">Tracking Pengiriman</a></li>
+            <li class="dropdown">
+                <a href="#">Laporan ▼</a>
+                <div class="dropdown-content">
+                    <a href="#">Monitoring Progress DO Bahan Ajar</a>
+                    <a href="#">Rekap Bahan Ajar</a>
+                    <a href="#">Laporan Bulanan</a>
+                </div>
+            </li>
+            <li><a href="#">History Transaksi</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div class="stok-controls">
+            <div class="search-filter-group">
+                <input type="text" id="search-stok" placeholder="Cari berdasarkan kode atau nama bahan ajar..." class="search-input">
+                <select id="filter-jenis" class="filter-select">
+                    <option value="">Semua Jenis</option>
+                    <option value="BMP">BMP</option>
+                    <option value="Non-BMP">Non-BMP</option>
+                </select>
+                </div>
+            <button id="add-stock-btn" class="btn primary">+ Tambah Bahan Ajar</button>
+        </div>
+
+        <div class="table-info">
+            <p>Menampilkan <span id="showing-count">0</span> dari <span id="total-count">0</span> bahan ajar</p>
+        </div>
+
+        <div class="table-container">
+            <table id="stok-table">
+                <thead>
+                    <tr>
+                        <th data-sort="kodeLokasi">Kode Lokasi <span class="sort-icon">⇅</span></th>
+                        <th data-sort="kodeBarang">Kode Barang <span class="sort-icon">⇅</span></th>
+                        <th data-sort="namaBarang">Nama Barang <span class="sort-icon">⇅</span></th>
+                        <th data-sort="jenisBarang">Jenis <span class="sort-icon">⇅</span></th>
+                        <th data-sort="edisi">Edisi <span class="sort-icon">⇅</span></th>
+                        <th data-sort="stok">Stok <span class="sort-icon">⇅</span></th>
+                        <th>Cover</th>
+                        <th>Aksi</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    
+                </tbody>
+            </table>
+        </div>
+
+        <div class="pagination" id="pagination">
+            
+        </div>
+    </main>
+
+    <div id="stok-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2 id="modal-title">Tambah Bahan Ajar</h2>
+            <form id="stok-form">
+                <div class="input-group">
+                    <label for="modal-kodeLokasi">Kode Lokasi</label>
+                    <input type="text" id="modal-kodeLokasi" required>
+                </div>
+                <div class="input-group">
+                    <label for="modal-kodeBarang">Kode Barang</label>
+                    <input type="text" id="modal-kodeBarang" required>
+                </div>
+                <div class="input-group">
+                    <label for="modal-namaBarang">Nama Barang</label>
+                    <input type="text" id="modal-namaBarang" required>
+                </div>
+                <div class="input-group">
+                    <label for="modal-jenisBarang">Jenis Barang</label>
+                    <select id="modal-jenisBarang" required>
+                        <option value="BMP">BMP</option>
+                        <option value="Non-BMP">Non-BMP</option>
+                    </select>
+                </div>
+                <div class="input-group">
+                    <label for="modal-edisi">Edisi</label>
+                    <input type="number" id="modal-edisi" required min="1">
+                </div>
+                <div class="input-group">
+                    <label for="modal-stok">Stok</label>
+                    <input type="number" id="modal-stok" required min="0">
+                </div>
+                <button type="submit" class="btn primary">Simpan</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Universitas Terbuka. All rights reserved.</p>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
